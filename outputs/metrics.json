@@ -1,0 +1,284 @@
+{
+  "dataset": {
+    "name": "Online Shoppers Purchasing Intention (UCI 468)",
+    "rows": 12330,
+    "columns": 18,
+    "source": "https://archive.ics.uci.edu/dataset/468/online+shoppers+purchasing+intention+dataset",
+    "licence": "CC BY 4.0",
+    "has_ad_spend": false
+  },
+  "overall": {
+    "sessions": 12330,
+    "purchases": 1908,
+    "conversion_pct": 15.47,
+    "total_page_value": 72614.55,
+    "value_per_session": 5.89
+  },
+  "funnel": {
+    "sessions": 12330,
+    "reached_product_page": 12292,
+    "high_intent": 2730,
+    "purchased": 1908
+  },
+  "by_traffic_type": [
+    {
+      "group": "2",
+      "sessions": 3913,
+      "purchases": 847,
+      "conversion_pct": 21.65,
+      "value_per_session": 8.3
+    },
+    {
+      "group": "1",
+      "sessions": 2451,
+      "purchases": 262,
+      "conversion_pct": 10.69,
+      "value_per_session": 3.46
+    },
+    {
+      "group": "3",
+      "sessions": 2052,
+      "purchases": 180,
+      "conversion_pct": 8.77,
+      "value_per_session": 3.28
+    },
+    {
+      "group": "4",
+      "sessions": 1069,
+      "purchases": 165,
+      "conversion_pct": 15.43,
+      "value_per_session": 7.04
+    },
+    {
+      "group": "13",
+      "sessions": 738,
+      "purchases": 43,
+      "conversion_pct": 5.83,
+      "value_per_session": 2.35
+    },
+    {
+      "group": "10",
+      "sessions": 450,
+      "purchases": 90,
+      "conversion_pct": 20.0,
+      "value_per_session": 6.21
+    },
+    {
+      "group": "6",
+      "sessions": 444,
+      "purchases": 53,
+      "conversion_pct": 11.94,
+      "value_per_session": 5.08
+    },
+    {
+      "group": "8",
+      "sessions": 343,
+      "purchases": 95,
+      "conversion_pct": 27.7,
+      "value_per_session": 10.3
+    },
+    {
+      "group": "5",
+      "sessions": 260,
+      "purchases": 56,
+      "conversion_pct": 21.54,
+      "value_per_session": 7.71
+    },
+    {
+      "group": "11",
+      "sessions": 247,
+      "purchases": 47,
+      "conversion_pct": 19.03,
+      "value_per_session": 5.07
+    },
+    {
+      "group": "20",
+      "sessions": 198,
+      "purchases": 50,
+      "conversion_pct": 25.25,
+      "value_per_session": 15.13
+    },
+    {
+      "group": "9",
+      "sessions": 42,
+      "purchases": 4,
+      "conversion_pct": 9.52,
+      "value_per_session": 3.82
+    },
+    {
+      "group": "7",
+      "sessions": 40,
+      "purchases": 12,
+      "conversion_pct": 30.0,
+      "value_per_session": 13.57
+    },
+    {
+      "group": "15",
+      "sessions": 38,
+      "purchases": 0,
+      "conversion_pct": 0.0,
+      "value_per_session": 0.04
+    },
+    {
+      "group": "19",
+      "sessions": 17,
+      "purchases": 1,
+      "conversion_pct": 5.88,
+      "value_per_session": 3.5
+    },
+    {
+      "group": "14",
+      "sessions": 13,
+      "purchases": 2,
+      "conversion_pct": 15.38,
+      "value_per_session": 4.94
+    },
+    {
+      "group": "18",
+      "sessions": 10,
+      "purchases": 0,
+      "conversion_pct": 0.0,
+      "value_per_session": 0.0
+    },
+    {
+      "group": "16",
+      "sessions": 3,
+      "purchases": 1,
+      "conversion_pct": 33.33,
+      "value_per_session": 0.0
+    },
+    {
+      "group": "12",
+      "sessions": 1,
+      "purchases": 0,
+      "conversion_pct": 0.0,
+      "value_per_session": 0.0
+    },
+    {
+      "group": "17",
+      "sessions": 1,
+      "purchases": 0,
+      "conversion_pct": 0.0,
+      "value_per_session": 0.0
+    }
+  ],
+  "by_month": [
+    {
+      "group": "Feb",
+      "sessions": 184,
+      "purchases": 3,
+      "conversion_pct": 1.63,
+      "value_per_session": 0.89
+    },
+    {
+      "group": "Mar",
+      "sessions": 1907,
+      "purchases": 192,
+      "conversion_pct": 10.07,
+      "value_per_session": 3.96
+    },
+    {
+      "group": "May",
+      "sessions": 3364,
+      "purchases": 365,
+      "conversion_pct": 10.85,
+      "value_per_session": 5.43
+    },
+    {
+      "group": "June",
+      "sessions": 288,
+      "purchases": 29,
+      "conversion_pct": 10.07,
+      "value_per_session": 3.39
+    },
+    {
+      "group": "Jul",
+      "sessions": 432,
+      "purchases": 66,
+      "conversion_pct": 15.28,
+      "value_per_session": 4.1
+    },
+    {
+      "group": "Aug",
+      "sessions": 433,
+      "purchases": 76,
+      "conversion_pct": 17.55,
+      "value_per_session": 5.94
+    },
+    {
+      "group": "Sep",
+      "sessions": 448,
+      "purchases": 86,
+      "conversion_pct": 19.2,
+      "value_per_session": 7.56
+    },
+    {
+      "group": "Oct",
+      "sessions": 549,
+      "purchases": 115,
+      "conversion_pct": 20.95,
+      "value_per_session": 8.65
+    },
+    {
+      "group": "Nov",
+      "sessions": 2998,
+      "purchases": 760,
+      "conversion_pct": 25.35,
+      "value_per_session": 7.13
+    },
+    {
+      "group": "Dec",
+      "sessions": 1727,
+      "purchases": 216,
+      "conversion_pct": 12.51,
+      "value_per_session": 6.83
+    }
+  ],
+  "by_visitor_type": [
+    {
+      "group": "Returning_Visitor",
+      "sessions": 10551,
+      "purchases": 1470,
+      "conversion_pct": 13.93,
+      "value_per_session": 5.01
+    },
+    {
+      "group": "New_Visitor",
+      "sessions": 1694,
+      "purchases": 422,
+      "conversion_pct": 24.91,
+      "value_per_session": 10.77
+    },
+    {
+      "group": "Other",
+      "sessions": 85,
+      "purchases": 16,
+      "conversion_pct": 18.82,
+      "value_per_session": 18.19
+    }
+  ],
+  "by_weekend": [
+    {
+      "group": "False",
+      "sessions": 9462,
+      "purchases": 1409,
+      "conversion_pct": 14.89,
+      "value_per_session": 5.77
+    },
+    {
+      "group": "True",
+      "sessions": 2868,
+      "purchases": 499,
+      "conversion_pct": 17.4,
+      "value_per_session": 6.29
+    }
+  ],
+  "sql_checks": {
+    "sessions_match": true,
+    "purchases_match": true,
+    "funnel_matches": true,
+    "traffic_rates_match": true,
+    "month_rates_match": true,
+    "visitor_rates_match": true
+  }
+}
